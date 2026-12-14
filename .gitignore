@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+
+# Cached datasets (downloaded automatically on first scan)
+app/data/
+
+# Local secrets / editor files
+.env
+*.log
+.vscode/
+.idea/
